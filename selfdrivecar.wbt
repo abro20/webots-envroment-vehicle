@@ -1,0 +1,1948 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/default/protos/SumoInterface.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/CurvedRoadSegment.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/RoadLine.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/StraightRoadSegment.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/RoadIntersection.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/GenericTrafficLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/CrossRoadsTrafficLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/BuildingUnderConstruction.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/CommercialBuilding.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/UBuilding.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/HollowBuilding.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/Hotel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/TheThreeTowers.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/CyberboticsTower.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/BigGlassTower.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/Auditorium.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/Museum.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/ResidentialBuilding.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/SimpleBuilding.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/Forest.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/trees/protos/SimpleTree.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/PedestrianCrossing.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/CautionSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/CautionPanel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/OrderSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/StopSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/SpeedLimitSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/SpeedLimitPanel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/HighwayPole.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/HighwaySign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/Crossroad.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/bmw/BmwX5Simple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/citroen/CitroenCZeroSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/toyota/ToyotaPriusSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/lincoln/LincolnMKZSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/range_rover/RangeRoverSportSVRSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/tesla/TeslaModel3Simple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/mercedes_benz/MercedesBenzSprinterSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/BusSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/TruckSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/TruckTrailerSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/TruckTankSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/ScooterSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/ScooterDriver.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/MotorbikeSimple.proto"
+IMPORTABLE EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/MotorbikeDriver.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/WorkBarrier.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/ParkingLines.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/bmw/BmwX5.proto"
+
+WorldInfo {
+  ERP 0.6
+  basicTimeStep 10
+  lineScale 1
+  contactProperties [
+    ContactProperties {
+      coulombFriction [
+        8
+      ]
+      softCFM 1e-05
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+    ContactProperties {
+      material2 "CitroenCZeroWheels"
+      coulombFriction [
+        8
+      ]
+      softCFM 1e-05
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+    ContactProperties {
+      material2 "ToyotaPriusWheels"
+      coulombFriction [
+        8
+      ]
+      softCFM 1e-05
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+    ContactProperties {
+      material2 "LincolnMKZWheels"
+      coulombFriction [
+        8
+      ]
+      softCFM 1e-05
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+    ContactProperties {
+      material2 "RangeRoverSportSVRWheels"
+      coulombFriction [
+        8
+      ]
+      softCFM 1e-05
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+    ContactProperties {
+      material2 "TruckWheels"
+      coulombFriction [
+        8
+      ]
+      softCFM 1e-05
+      bumpSound ""
+      rollSound ""
+      slideSound ""
+    }
+  ]
+}
+Viewpoint {
+  orientation -0.010222676185799416 -0.01265539468050427 -0.9998676601816266 1.3593302731039503
+  position -222.27650838721047 26.83723578727343 29.733832067330255
+  near 1
+  lensFlare LensFlare {
+  }
+}
+DEF GROUND Solid {
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.8 0.8
+        baseColorMap ImageTexture {
+          url [
+            "https://raw.githubusercontent.com/cyberbotics/webots/R2023b/projects/vehicles/worlds/textures/ground.jpg"
+          ]
+        }
+        roughness 0.5
+        metalness 0
+        textureTransform TextureTransform {
+          scale 500 500
+        }
+      }
+      geometry DEF GROUND_PLANE Plane {
+        size 2000 2000
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject USE GROUND_PLANE
+  locked TRUE
+}
+WorkBarrier {
+  translation 50.26 -46.69 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(12)"
+}
+WorkBarrier {
+  translation 50.26 -45.08 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(13)"
+}
+WorkBarrier {
+  translation 50.26 -43.45 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(14)"
+}
+WorkBarrier {
+  translation 50.26 -41.66 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(15)"
+}
+WorkBarrier {
+  translation 50.26 -48.3 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(16)"
+}
+WorkBarrier {
+  translation 50.26 -40.06 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(17)"
+}
+WorkBarrier {
+  translation 50.26 -49.91 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(18)"
+}
+WorkBarrier {
+  translation -40.86 49.7 0
+  rotation 0 0 1 1.5708
+  name "work barrier(19)"
+}
+WorkBarrier {
+  translation -40.55 47.47 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(1)"
+}
+WorkBarrier {
+  translation -40.55 45.99 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(2)"
+}
+WorkBarrier {
+  translation -40.55 44.51 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(3)"
+}
+WorkBarrier {
+  translation -40.55 42.94 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(4)"
+}
+WorkBarrier {
+  translation -40.55 41.3 0
+  rotation 0 0 -1 -5.307179586466759e-06
+  name "work barrier(5)"
+}
+Pose {
+  translation 165.111 -55.5957 -0.145564
+  rotation 0.5773549358457664 0.5773469358466554 -0.5773489358464331 -2.094395307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+Pose {
+  translation -44.7585 109.035 -0.147029
+  rotation -0.5773549358457664 -0.5773469358466554 0.5773489358464331 2.0944
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+Pose {
+  translation 165.111 -55.5957 -0.145564
+  rotation 0.5773549358457664 0.5773469358466554 -0.5773489358464331 -2.094395307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+Pose {
+  translation 85.421 92.9743 -0.146639
+  rotation -2.058879362844633e-06 0.7071107811724974 0.7071027811749732 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+Pose {
+  translation 104.511 -0.575672 -0.146042
+  rotation 0.5773549358457664 0.5773469358466554 -0.5773489358464331 -2.094395307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+Pose {
+  translation 44.9611 5.32503 0.0328
+  rotation 0.5773609357481032 0.5773349357509967 -0.577354935748771 -2.0943853071795866
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+Pose {
+  translation -44.9789 5.32737 0.0340359
+  rotation 0.5773609357481032 0.5773349357509967 -0.577354935748771 -2.0943853071795866
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Fog {
+  color 0.3607843137254902 0.3607843137254902 0.3607843137254902
+  visibilityRange 1200
+}
+SumoInterface {
+  gui FALSE
+}
+WorkBarrier {
+  translation 0 -15.27 0
+}
+DEF GROUND Solid {
+  boundingObject DEF GROUND_PLANE Plane {
+    size 2000 2000
+  }
+  locked TRUE
+}
+StraightRoadSegment {
+  translation -45 33 0.02
+  rotation 0 0 1 -1.5708
+  name "road(2)"
+  id "5"
+  startJunction "43"
+  endJunction "25"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 38
+}
+StraightRoadSegment {
+  translation 125 93 0.02
+  rotation 0 0 1 3.14156
+  name "road(2)"
+  id "12"
+  startJunction "27"
+  endJunction "28"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 17
+}
+StraightRoadSegment {
+  translation 45 -66 0.02
+  rotation 0 0 1 1.5708
+  name "road(2)"
+  id "24"
+  startJunction "26"
+  endJunction "31"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 9
+}
+StraightRoadSegment {
+  translation 56 -45 0.02
+  name "road(2)"
+  id "24"
+  startJunction "26"
+  endJunction "31"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 9
+}
+SpeedLimitSign {
+  translation 152.76 0 0
+  name "speed limit(9)"
+}
+ParkingLines {
+  translation -30.03 -86.6 0
+  numberOfCarParks 15
+}
+CautionSign {
+  translation 0 32.96 0
+  name "caution sign(10)"
+}
+CautionSign {
+  translation -176.08 194.391 0
+  rotation 0 0 1 -2.2831853071795862
+  name "caution sign(9)"
+  signBoards [
+    CautionPanel {
+      translation 0 0 -0.17
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/turn_right.jpg"
+      ]
+    }
+  ]
+}
+OrderSign {
+  translation 94.1811 115.688 0
+  rotation 0 0 1 2
+  name "order sign(1)"
+  signBoards []
+}
+SpeedLimitSign {
+  translation 13.0852 246.476 0
+  rotation 0 0 -1 2.3562
+  name "speed limit(7)"
+  signBoards [
+    SpeedLimitPanel {
+      translation 0.023 0 0
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/speed_limit_65.jpg"
+      ]
+    }
+  ]
+}
+CautionSign {
+  translation -132.67 -203.5 0
+  rotation 0 0 1 -0.5236
+  name "caution sign(8)"
+  signBoards [
+    CautionPanel {
+      translation 0 0 -0.17
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/turn_right.jpg"
+      ]
+    }
+  ]
+}
+CautionSign {
+  translation -54.0767 -118.361 0
+  rotation 0 0 1 -0.5236
+  name "caution sign(7)"
+  signBoards [
+    CautionPanel {
+      translation 0 0 -0.17
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/turn_right.jpg"
+      ]
+    }
+  ]
+}
+CautionSign {
+  translation -0.781221 32.7191 0
+  rotation 0 0 1 0.6545
+  name "caution sign(6)"
+  signBoards [
+    CautionPanel {
+      translation 0 0 -0.17
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/cross_roads.jpg"
+      ]
+    }
+  ]
+}
+StopSign {
+  translation 124.129 79.9874 0
+  rotation 0 0 1 -0.1308996938995747
+  name "stop sign(1)"
+}
+SpeedLimitSign {
+  translation 26.6277 -200 0
+  rotation 0 0 1 0.6545
+  name "speed limit(5)"
+  signBoards [
+    SpeedLimitPanel {
+      translation 0.023 0 0
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/speed_limit_55.jpg"
+      ]
+    }
+  ]
+}
+CurvedRoadSegment {
+  translation -149.5 -147 0.02
+  rotation 0 0 1 3.14156
+  name "road(2)"
+  id "2"
+  startJunction "38"
+  endJunction "39"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+CurvedRoadSegment {
+  translation -149.5 190.5 0.02
+  rotation 0 0 1 1.5708
+  name "road(2)"
+  id "0"
+  startJunction "40"
+  endJunction "26"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+StraightRoadSegment {
+  translation -190 190.5 0.02
+  rotation 0 0 1 -1.5708
+  name "road(2)"
+  id "14"
+  startJunction "34"
+  endJunction "35"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 337.5
+}
+CurvedRoadSegment {
+  translation -64.5 4.5 0.02
+  rotation 0 0 1 1.5708
+  id "0"
+  startJunction "40"
+  endJunction "26"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+StraightRoadSegment {
+  translation -105 4.5 0.02
+  rotation 0 0 1 -1.5708
+  name "road(1)"
+  id "1"
+  startJunction "40"
+  endJunction "39"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 69
+}
+CurvedRoadSegment {
+  translation -64.5 -64.5 0.02
+  rotation 0 0 1 3.14156
+  name "road(2)"
+  id "2"
+  startJunction "38"
+  endJunction "39"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+StraightRoadSegment {
+  translation -64.5 -105 0.02
+  name "road(3)"
+  id "3"
+  startJunction "38"
+  endJunction "37"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 69
+}
+CurvedRoadSegment {
+  translation 4.5 -64.5 0.02
+  rotation 0 0 1 -1.5708
+  name "road(4)"
+  id "4"
+  startJunction "25"
+  endJunction "37"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+RoadIntersection {
+  translation 45 -45 0.02
+  rotation 0 0 1 0.785398
+  id "25"
+  connectedRoadIDs [
+    "9"
+    "10"
+    "4"
+    "5"
+  ]
+  startRoadsLength [
+    8.75
+  ]
+  startRoadsStartLine [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_dashed.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_dashed.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_triangle.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_triangle.png"
+  ]
+  startRoadsLine [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  startRoadBorder FALSE
+}
+Pose {
+  translation -190.559 -55.5934 -0.146428
+  rotation 0.5773549358457664 0.5773469358466554 -0.5773489358464331 -2.094395307179586
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 1 0.8 0.3
+        roughness 0.4
+      }
+      geometry Cylinder {
+        height 7
+        radius 0.3
+      }
+    }
+  ]
+  rotationStep 0.2618
+}
+RoadIntersection {
+  translation -45 45 0.02
+  rotation 0 0 1 0.785398
+  name "road intersection(1)"
+  id "25"
+  connectedRoadIDs [
+    "9"
+    "10"
+    "4"
+    "5"
+  ]
+  startRoadsLength [
+    8.75
+  ]
+  startRoadsStartLine [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_dashed.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_dashed.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_triangle.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_triangle.png"
+  ]
+  startRoadsLine [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  startRoadBorder FALSE
+}
+StraightRoadSegment {
+  translation 45 4.5 0.02
+  rotation 0 0 1 -1.5708
+  name "road(5)"
+  id "5"
+  startJunction "43"
+  endJunction "25"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 38
+}
+CurvedRoadSegment {
+  translation 4.5 4.5 0.02
+  name "road(6)"
+  id "6"
+  startJunction "44"
+  endJunction "43"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+StraightRoadSegment {
+  translation -32.8 45 0.02
+  name "road(7)"
+  id "7"
+  startJunction "26"
+  endJunction "44"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 40
+}
+StraightRoadSegment {
+  translation -64.6 45 0.02
+  name "road(2)"
+  id "7"
+  startJunction "26"
+  endJunction "44"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+}
+RoadIntersection {
+  translation 105 93 0.02
+  rotation 0 0 1 0.785398
+  name "road intersection(2)"
+  id "27"
+  connectedRoadIDs [
+    "12"
+    "20"
+    "17"
+    "16"
+  ]
+  startRoadsLength [
+    8.75
+  ]
+  startRoadsStartLine [
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_dashed.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_dashed.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_triangle.png"
+    "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/textures/road_line_triangle.png"
+  ]
+  startRoadsLine [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  startRoadBorder FALSE
+}
+StraightRoadSegment {
+  translation 125 93 0.02
+  rotation 0 0 1 3.14156
+  name "road(2)"
+  id "12"
+  startJunction "27"
+  endJunction "28"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 17
+}
+CurvedRoadSegment {
+  translation -4.5 -4.5 0.02
+  rotation 0 0 1 3.14156
+  name "road(8)"
+  id "8"
+  startJunction "42"
+  endJunction "41"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+StraightRoadSegment {
+  translation -4.5 -45 0.02
+  name "road(9)"
+  id "9"
+  startJunction "42"
+  endJunction "25"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 38
+}
+StraightRoadSegment {
+  translation -30 -86 0
+  name "road(2)"
+  width 15
+  lines [
+    RoadLine {
+      type "none"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  length 40
+}
+StopSign {
+  translation -57.24 31.4 0
+  rotation 0 0 1 -1.9269856132800118
+  name "stop sign(2)"
+}
+SpeedLimitSign {
+  translation -202.231 49.9941 0
+  name "speed limit(6)"
+  signBoards [
+    SpeedLimitPanel {
+      translation 0.023 0 0
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/one_way_sign_left.jpg"
+      ]
+    }
+  ]
+}
+CurvedRoadSegment {
+  translation 64.5 -4.5 0.02
+  rotation 0 0 1 -1.5708
+  name "road(10)"
+  id "10"
+  startJunction "45"
+  endJunction "25"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+CurvedRoadSegment {
+  translation 75 -97.5 0.02
+  rotation 0 0 1 -1.5708
+  name "road(11)"
+  id "11"
+  startJunction "35"
+  endJunction "36"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 90
+}
+StraightRoadSegment {
+  translation 95 93 0.02
+  rotation 0 0 1 3.14156
+  name "road(12)"
+  id "12"
+  startJunction "27"
+  endJunction "28"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 20
+}
+StraightRoadSegment {
+  translation 125 93 0.02
+  rotation 0 0 1 3.14156
+  name "road(2)"
+  id "12"
+  startJunction "27"
+  endJunction "28"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 17
+}
+StraightRoadSegment {
+  translation 75 -187.5 0.02
+  rotation 0 0 -1 3.14156
+  name "road(13)"
+  id "13"
+  startJunction "36"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 225.5
+}
+DEF WEBOTS_VEHICLE0 BmwX5 {
+  hidden position_0_0 0.031275924272117804
+  hidden position2_0_0 1154.1399680725033
+  hidden position_0_1 1.0001775572881741
+  hidden position2_0_1 1167.2180677417
+  hidden position_0_2 1876.5826705876648
+  hidden position_0_3 1939.082964800841
+  hidden position_0_8 0.30858881771564484
+  hidden position_0_9 0.07997109522333645
+  hidden rotation_1 -0.014859893313769882 -0.9998864929038052 0.0024869417427822557 3.476098090170795
+  hidden rotation_2 0.4232590035390514 0.7716385428849479 0.4747902432206495 4.571767101616224
+  hidden rotation_3 0 1 0 2.605405720730295
+  hidden rotation_4 0 -1 0 1.6562762840494818
+  hidden rotation_23 0 -0.3205961743168832 0.9472159695726096 0.3085888177156451
+  hidden translation_24 -0.023072903424742996 0.16001522286137454 -0.0258981569053246
+  hidden rotation_24 0.7466598432279096 0 -0.6652060421485012 0.07997109522333733
+  translation -192.30682121719144 -153.25347373665645 0.5280856679611492
+  rotation 0.07132174318332125 0.106145318365409 0.9917894838817349 1.6786906898990375
+  name "cnn_selfdrive"
+  controller "cnnpro"
+  sensorsSlotTop [
+    Camera {
+      translation 0.72 0.34 0.78
+      children [
+        Pose {
+          translation -0.05 0 0
+          rotation 0 -1 0 1.5708
+          children [
+            Shape {
+              appearance PBRAppearance {
+                baseColor 0.8 0.8 0.8
+                roughness 1
+                metalness 0
+              }
+              geometry Cylinder {
+                height 0.1
+                radius 0.04
+              }
+            }
+          ]
+        }
+      ]
+      fieldOfView 1
+      width 256
+      height 256
+    }
+  ]
+  sensorsSlotCenter [
+    GPS {
+    }
+    Gyro {
+    }
+    Display {
+      width 200
+      height 150
+    }
+  ]
+}
+StraightRoadSegment {
+  translation 165 52.5 0.02
+  rotation 0 0 1 -1.5708
+  name "road(14)"
+  id "14"
+  startJunction "34"
+  endJunction "35"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 150
+}
+StraightRoadSegment {
+  translation 64.5 231 0.02
+  rotation 0 0 1 3.14156
+  name "road(15)"
+  id "15"
+  startJunction "32"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 214
+}
+SpeedLimitSign {
+  translation -39.4311 240.164 0
+  name "speed limit(8)"
+  signBoards [
+    SpeedLimitPanel {
+      translation 0.023 0 0
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/one_way_sign_left.jpg"
+      ]
+    }
+  ]
+}
+StraightRoadSegment {
+  translation 105 105 0.02
+  rotation 0 0 1 1.57079
+  name "road(16)"
+  id "16"
+  startJunction "27"
+  endJunction "33"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 86
+}
+StraightRoadSegment {
+  translation 105 -4.5 0.02
+  rotation 0 0 1 1.57079
+  name "road(17)"
+  id "17"
+  startJunction "45"
+  endJunction "27"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 86
+}
+CurvedRoadSegment {
+  translation 76.5 133.5 0.02
+  rotation 0 0 -1 3.14156
+  name "road(18)"
+  id "18"
+  startJunction "28"
+  endJunction "29"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+CurvedRoadSegment {
+  translation 64.5 190.5 0.02
+  name "road(19)"
+  id "19"
+  startJunction "32"
+  endJunction "33"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+CurvedRoadSegment {
+  translation 124.5 52.5 0.02
+  name "road(20)"
+  id "20"
+  startJunction "27"
+  endJunction "34"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+CurvedRoadSegment {
+  translation -4.5 133.5 0.02
+  name "road(21)"
+  id "21"
+  startJunction "30"
+  endJunction "29"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+CurvedRoadSegment {
+  translation -4.5 133.5 0.02
+  rotation 0 0 1 1.5708
+  name "road(22)"
+  id "22"
+  startJunction "31"
+  endJunction "30"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  curvatureRadius 40.5
+}
+CautionSign {
+  translation -21.8 33.13 0
+  name "caution sign(11)"
+}
+GenericTrafficLight {
+  translation -55.54 34.14 0.12
+  name "generic traffic light(1)"
+  state "green"
+}
+StraightRoadSegment {
+  translation -45 50 0.02
+  rotation 0 0 1 1.5708
+  name "road(24)"
+  id "24"
+  startJunction "26"
+  endJunction "31"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  length 85
+}
+GenericTrafficLight {
+  translation -34.665 55.2732 0
+  startGreen FALSE
+  greenTime 10
+  redTime 10
+  state "red"
+}
+CrossRoadsTrafficLight {
+  translation 45 -45 0
+  size 12 7
+}
+BuildingUnderConstruction {
+  translation 78.5008 177.99 0
+}
+CommercialBuilding {
+  translation -135.323 -132.428 0
+}
+UBuilding {
+  translation -134.557 81.9927 0
+}
+HollowBuilding {
+  translation 0 -6.02 0
+}
+Hotel {
+  translation -9.97953 71.6228 0
+}
+TheThreeTowers {
+  translation 68.118 -90.636 0
+}
+CyberboticsTower {
+  translation 27.5187 68.7504 0
+}
+BigGlassTower {
+  translation 198.918 -9.29499 0
+  rotation 0 0 1 1.5708
+}
+Auditorium {
+  translation -63.9296 -61.9719 0
+  rotation 0 0 1 0.654496
+}
+Museum {
+  translation -0.191182 -68.6571 0
+  rotation 0 0 1 1.5708
+}
+ResidentialBuilding {
+  translation -69.274 -1.81329 0
+}
+SimpleBuilding {
+  translation 97.8047 -149.501 0
+  name "building(2)"
+  floorHeight 5
+  wallType "brick building"
+  roofType "gravel"
+  roofShape "flat roof"
+}
+SimpleBuilding {
+  translation 117.415 -135.778 0
+  name "building(3)"
+  floorHeight 5
+  wallType "brick building"
+  roofType "gravel"
+  roofShape "flat roof"
+}
+SimpleBuilding {
+  translation 126.106 -115.963 0
+  name "building(4)"
+  floorHeight 5
+  wallType "brick building"
+  roofType "gravel"
+  roofShape "flat roof"
+}
+SimpleBuilding {
+  translation 139.996 -95.9459 0
+  name "building(5)"
+  floorHeight 5
+  wallType "brick building"
+  roofType "gravel"
+  roofShape "flat roof"
+}
+SimpleBuilding {
+  translation -94.185 181.525 0
+  rotation 0 0 -1 2.618
+  name "building(9)"
+  floorNumber 6
+  corners [
+    0 0
+    -10 0
+    -10 -10
+    10 -10
+    10 20
+    0 20
+  ]
+  wallType "gray glass building"
+  roofType "gravel"
+  roofShape "flat roof"
+}
+SimpleBuilding {
+  translation -72.4649 -133.213 0
+  rotation 0 0 1 5.23599
+  name "building(10)"
+  floorNumber 2
+  corners [
+    0 0
+    -10 0
+    -10 -10
+    10 -10
+    10 10
+    0 10
+  ]
+  wallType "highrise"
+}
+SimpleBuilding {
+  translation -3.91795 144.18 0
+  name "building(13)"
+  wallType "residential building"
+}
+Forest {
+  rotation 0 0 1 -1.5608
+  shape [
+    -105.8 -117
+    -99 -150.8
+    -69.7 -174
+    -186 -176.3
+    -205.3 -140.5
+    -195 -117
+  ]
+  density 0.3
+}
+SimpleTree {
+  translation -86.3803 -3.69635 0
+}
+SimpleTree {
+  translation -86.3803 -18.9264 0
+  name "tree(1)"
+}
+SimpleTree {
+  translation -43.078 -123.055 0
+  name "tree(2)"
+}
+SimpleTree {
+  translation -22.318 -123.055 0
+  name "tree(3)"
+}
+SimpleTree {
+  translation 1.70201 -123.055 0
+  name "tree(4)"
+}
+SimpleTree {
+  translation 20.4431 130.5 0
+  name "tree(5)"
+}
+SimpleTree {
+  translation 53.4842 123.995 0
+  rotation 0 0 1 5.49779
+  name "tree(6)"
+}
+SimpleTree {
+  translation 83.0494 196.584 0
+  name "tree(7)"
+}
+SimpleTree {
+  translation -33.9112 179.976 0
+  rotation 0 -1 0 6.28319
+  name "tree(8)"
+}
+SimpleTree {
+  translation -59.8734 114.947 0
+  name "tree(9)"
+}
+SimpleTree {
+  translation -22.2335 150.308 0
+  rotation 0 -1 0 6.28319
+  name "tree(10)"
+}
+SimpleTree {
+  translation 16.4343 145.045 0
+  name "tree(11)"
+}
+SimpleTree {
+  translation 89.3742 77.3517 0
+  name "tree(12)"
+}
+SimpleTree {
+  translation 89.3742 59.8317 0
+  name "tree(13)"
+}
+SimpleTree {
+  translation 89.3742 42.5017 0
+  name "tree(14)"
+}
+SimpleTree {
+  translation 89.3742 24.6817 0
+  name "tree(15)"
+}
+SimpleTree {
+  translation 89.3742 6.71175 0
+  name "tree(16)"
+}
+SimpleTree {
+  translation 89.3742 -10.6583 0
+  name "tree(17)"
+}
+SimpleTree {
+  translation 137.36 -53.2389 0
+  name "tree(18)"
+}
+SimpleTree {
+  translation 110.762 -29.023 0
+  name "tree(20)"
+}
+SimpleTree {
+  translation 90.773 -54.456 0
+  name "tree(21)"
+}
+SimpleTree {
+  translation 40.292 -105.225 0
+  name "tree(22)"
+}
+SimpleTree {
+  translation -29.8047 -59.5626 0
+  name "tree(23)"
+}
+SimpleTree {
+  translation -56.111 -34.7085 0
+  name "tree(24)"
+}
+SimpleTree {
+  translation -86.3803 -38.0164 0
+  name "tree(25)"
+}
+SimpleTree {
+  translation -86.3803 9.02365 0
+  name "tree(26)"
+}
+PedestrianCrossing {
+  translation 45 -36.87 -0.06
+  rotation 0 0 1 -3.1415853071795863
+  size 8 3
+}
+PedestrianCrossing {
+  translation -45.08 53.3098 -0.06
+  rotation 0 0 1 -3.1415853071795863
+  name "pedestrian crossing(3)"
+  size 8 3
+}
+PedestrianCrossing {
+  translation -45.08 36.2498 -0.06
+  rotation 0 0 1 -3.1415853071795863
+  name "pedestrian crossing(5)"
+  size 8 3
+}
+PedestrianCrossing {
+  translation -56.4108 45.0693 -0.06
+  rotation 0 0 1 -1.5707853071795865
+  name "pedestrian crossing(1)"
+  size 8 5
+}
+PedestrianCrossing {
+  translation -35.9008 45.0693 -0.06
+  rotation 0 0 1 -1.5707853071795865
+  name "pedestrian crossing(4)"
+  size 8 5
+}
+PedestrianCrossing {
+  translation 35.2999 -45.1201 -0.06
+  rotation 0 0 1 -1.5707853071795865
+  name "pedestrian crossing(2)"
+  size 7 3
+}
+StraightRoadSegment {
+  translation -32.8 45 0.02
+  name "road(2)"
+  id "7"
+  startJunction "26"
+  endJunction "44"
+  numberOfForwardLanes 2
+  lines [
+    RoadLine {
+    }
+    RoadLine {
+      color 0.85 0.75 0.3
+      type "double"
+    }
+  ]
+  rightBorder FALSE
+  leftBorder FALSE
+  rightBarrier TRUE
+  leftBarrier TRUE
+  length 40
+}
+SpeedLimitSign {
+  translation 87.1538 -50.335 0
+  rotation 0 0 1 -3.14159
+  name "speed limit(3)"
+  signBoards [
+    SpeedLimitPanel {
+      translation 0.023 0 0
+      signImage [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/signs/us/speed_limit_65.jpg"
+      ]
+    }
+  ]
+}
+HighwayPole {
+  translation -17.67 -117.85 0
+  rotation 0 0 -1 3.14159
+  height 9
+  length 12
+  rightHorizontalSigns [
+    HighwaySign {
+      translation 0 -4.56 0
+      height 4
+      length 5.5
+      texture [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/highway_sign_bayonne.jpg"
+      ]
+    }
+  ]
+  rightVerticalSigns [
+    HighwaySign {
+      name "highway sign(1)"
+      height 2.5
+      length 3
+      texture [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/highway_sign_sebastian.jpg"
+      ]
+    }
+  ]
+}
+HighwayPole {
+  translation 118.15 72.97 0
+  rotation 0 0 1 -1.5707953071795862
+  name "highway pole(1)"
+  stand 2
+  height 8
+  length 25
+  thickness 0.3
+  curveRadius 0.5
+  rightHorizontalSigns [
+    HighwaySign {
+      translation 0 -3.95 0
+      height 4
+      length 5.5
+      color 0.6 0.6 0.6
+    }
+  ]
+  rightVerticalSigns []
+  leftVerticalSigns [
+    HighwaySign {
+      translation 0 0 0.58
+      name "highway sign(1)"
+      height 2.5
+      length 3
+      color 0.6 0.6 0.6
+      texture [
+        "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/textures/highway_sign_la_ciotat.jpg"
+      ]
+    }
+  ]
+}
+Crossroad {
+  translation 76.500107 93 0
+  id "28"
+  shape []
+  connectedRoadIDs [
+    "18"
+    "12"
+  ]
+}
+Crossroad {
+  translation 36 133.50015 0
+  name "crossroad(1)"
+  id "29"
+  shape []
+  connectedRoadIDs [
+    "21"
+    "18"
+  ]
+}
+Crossroad {
+  translation -4.500405 174 0
+  name "crossroad(2)"
+  id "30"
+  shape []
+  connectedRoadIDs [
+    "22"
+    "21"
+  ]
+}
+Crossroad {
+  translation -45.000035 133.49978 0
+  name "crossroad(3)"
+  id "31"
+  shape []
+  connectedRoadIDs [
+    "24"
+    "22"
+  ]
+}
+Crossroad {
+  translation 64.499851 231 0
+  name "crossroad(4)"
+  id "32"
+  shape []
+  connectedRoadIDs [
+    "15"
+    "19"
+  ]
+}
+Crossroad {
+  translation 104.99975 190.50007 0
+  name "crossroad(5)"
+  id "33"
+  shape []
+  connectedRoadIDs [
+    "16"
+    "19"
+  ]
+}
+Crossroad {
+  translation 165 52.500074 0
+  name "crossroad(6)"
+  id "34"
+  shape []
+  connectedRoadIDs [
+    "20"
+    "14"
+  ]
+}
+Crossroad {
+  translation 165.00028 -97.499835 0
+  name "crossroad(7)"
+  id "35"
+  shape []
+  connectedRoadIDs [
+    "11"
+    "14"
+  ]
+}
+Crossroad {
+  translation 75 -187.5 0
+  name "crossroad(8)"
+  id "36"
+  shape []
+  connectedRoadIDs [
+    "13"
+    "11"
+  ]
+}
+Crossroad {
+  translation 4.5 -104.99975 0
+  name "crossroad(9)"
+  id "37"
+  shape []
+  connectedRoadIDs [
+    "3"
+    "4"
+  ]
+}
+Crossroad {
+  translation -64.5 -105 0
+  name "crossroad(10)"
+  id "38"
+  shape []
+  connectedRoadIDs [
+    "2"
+    "3"
+  ]
+}
+Crossroad {
+  translation -104.99987 -64.499926 0
+  name "crossroad(11)"
+  id "39"
+  shape []
+  connectedRoadIDs [
+    "1"
+    "2"
+  ]
+}
+Crossroad {
+  translation -105 4.4999794 0
+  name "crossroad(12)"
+  id "40"
+  shape []
+  connectedRoadIDs [
+    "0"
+    "1"
+  ]
+}
+Crossroad {
+  translation -45.000015 -4.4999256 0
+  name "crossroad(13)"
+  id "41"
+  shape []
+  connectedRoadIDs [
+    "23"
+    "8"
+  ]
+}
+Crossroad {
+  translation -4.5 -45 0
+  name "crossroad(14)"
+  id "42"
+  shape []
+  connectedRoadIDs [
+    "9"
+    "8"
+  ]
+}
+Crossroad {
+  translation 45 4.5000744 0
+  name "crossroad(15)"
+  id "43"
+  shape []
+  connectedRoadIDs [
+    "5"
+    "6"
+  ]
+}
+Crossroad {
+  translation 4.4998512 45.00011 0
+  name "crossroad(16)"
+  id "44"
+  shape []
+  connectedRoadIDs [
+    "7"
+    "6"
+  ]
+}
+Crossroad {
+  translation 105 -4.4999256 0
+  name "crossroad(17)"
+  id "45"
+  shape []
+  connectedRoadIDs [
+    "10"
+    "17"
+  ]
+}
+Forest {
+  translation -141.13 0 0
+}
+Forest {
+  translation -141.54 -33.71 0
+}
